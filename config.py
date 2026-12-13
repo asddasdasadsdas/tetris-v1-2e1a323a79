@@ -1,0 +1,13 @@
+WIDTH = 10
+HEIGHT = 20
+INITIAL_INTERVAL = 0.8
+MIN_INTERVAL = 0.1
+INTERVAL_STEP = 0.05
+LINES_PER_LEVEL = 10
+
+COLORS = {
+    "I": "\033[36m", "O": "\033[33m", "T": "\033[35m",
+    "S": "\033[32m", "Z": "\033[31m", "J": "\033[34m", "L": "\033[38;5;208m",
+}
+RESET = "\033[0m"
+SCORES = {1: 100, 2: 300, 3: 500, 4: 800}
